@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتي</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="header-right">
+                <div class="logo-placeholder"><img src="M.png" alt="logo"></div>
+                <div class="emblem-placeholder"><img src="A.png" alt="logo"></div>
+            </div>
+            <div class="header-left">
+                <button class="icon-btn" aria-label="الإشعارات">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="الإعدادات">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path
+                            d="M12 1v3m0 16v3M4.22 4.22l2.12 2.12m11.32 11.32l2.12 2.12M1 12h3m16 0h3M4.22 19.78l2.12-2.12m11.32-11.32l2.12-2.12">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <h1 class="main-title">خدماتي</h1>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <div class="search-bar">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input type="text" id="searchInput" placeholder="ابحث باسم الخدمة" class="search-input">
+        </div>
+    </div>
+
+    <!-- Services Grid -->
+    <main class="services-grid" id="servicesGrid">
+        <div class="service-card" data-title="خدمات التوثيق">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <path d="M12 11c0 1.66-1.34 3-3 3s-3-1.34-3-3 1.34-3 3-3 3 1.34 3 3z"></path>
+                <path d="M3 11c0-4.97 4.03-9 9-9s9 4.03 9 9c0 1.45-.35 2.82-.96 4.03"></path>
+                <path d="M9 22c-1.66 0-3-1.34-3-3s1.34-3 3-3"></path>
+                <path d="M15 16c1.66 0 3 1.34 3 3s-1.34 3-3 3"></path>
+                <ellipse cx="12" cy="17" rx="6" ry="4"></ellipse>
+            </svg>
+            <h3 class="card-title">خدمات التوثق</h3>
+        </div>
+
+        <div class="service-card" data-title="تسجيل حادث بسيط">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <path d="M9 11H3v5a2 2 0 0 0 2 2h4"></path>
+                <path d="M9 11V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2"></path>
+                <circle cx="9" cy="17" r="2"></circle>
+                <circle cx="17" cy="17" r="2"></circle>
+            </svg>
+            <h3 class="card-title">تسجيل حادث بسيط</h3>
+        </div>
+
+        <div class="service-card" data-title="خدمات سجل الأسرة">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <circle cx="8" cy="10" r="2"></circle>
+                <circle cx="16" cy="10" r="2"></circle>
+                <path d="M6 18c0-2 1.5-3 4-3h4c2.5 0 4 1 4 3"></path>
+                <line x1="6" y1="15" x2="10" y2="15"></line>
+            </svg>
+            <h3 class="card-title">خدمات سجل الأسرة</h3>
+        </div>
+
+        <div class="service-card" data-title="خدمات الهوية الوطنية">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <line x1="7" y1="10" x2="11" y2="10"></line>
+                <line x1="7" y1="14" x2="11" y2="14"></line>
+                <rect x="15" y="9" width="3" height="6"></rect>
+            </svg>
+            <h3 class="card-title">خدمات الهوية الوطنية</h3>
+        </div>
+
+        <div class="service-card" data-title="الإبلاغ عن فقدان الجواز السعودي">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+                <rect x="8" y="8" width="8" height="8" rx="1" stroke-dasharray="2 2"></rect>
+            </svg>
+            <h3 class="card-title">الإبلاغ عن فقدان الجواز السعودي</h3>
+        </div>
+
+        <div class="service-card" data-title="إصدار جواز السفر السعودي">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+            </svg>
+            <h3 class="card-title">إصدار جواز السفر السعودي</h3>
+        </div>
+
+        <div class="service-card" data-title="تقدير">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                <circle cx="12" cy="7" r="1"></circle>
+            </svg>
+            <h3 class="card-title">تقدير</h3>
+        </div>
+
+        <div class="service-card" data-title="تسجيل المواليد">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <h3 class="card-title">تسجيل المواليد</h3>
+        </div>
+
+        <div class="service-card" data-title="تجديد رخصة القيادة">
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <line x1="7" y1="10" x2="11" y2="10"></line>
+                <line x1="7" y1="14" x2="11" y2="14"></line>
+                <circle cx="16" cy="12" r="2"></circle>
+            </svg>
+            <h3 class="card-title">تجديد رخصة القيادة</h3>
+        </div>
+
+        <div class="service-card special-service" data-title="خدمة المفقودات" data-page="lost-items">
+            <span class="new-badge">جديد</span>
+            <svg class="card-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+                <path d="M11 7v4"></path>
+                <circle cx="11" cy="14" r="0.5" fill="currentColor"></circle>
+            </svg>
+            <h3 class="card-title">خدمة المفقودات</h3>
+        </div>
+    </main>
+
+    <!-- Floating Chat Button -->
+    <button class="floating-chat" aria-label="الدردشة">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </button>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <button class="nav-item" data-page="home">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>الرئيسية</span>
+        </button>
+
+        <button class="nav-item active" data-page="services">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            </svg>
+            <span>خدماتي</span>
+        </button>
+
+        <button class="nav-item" data-page="family">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>عائلتي</span>
+        </button>
+
+        <button class="nav-item" data-page="workers">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>عمالي</span>
+        </button>
+
+        <button class="nav-item" data-page="other">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>خدمات أخرى</span>
+        </button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمة المفقودات</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="lost-items.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="header-right">
+                <button class="back-btn" onclick="window.location.href='index.html'" aria-label="رجوع">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6"></path>
+                    </svg>
+                </button>
+                <h2 class="page-title">خدمة المفقودات</h2>
+            </div>
+            <div class="header-left">
+                <button class="icon-btn" aria-label="الإشعارات">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="lost-items-main">
+        <!-- Quick Action Buttons -->
+        <section class="quick-actions">
+            <button class="action-btn lost-btn" onclick="window.location.href='report-lost.html'">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="15" y1="9" x2="9" y2="15"></line>
+                    <line x1="9" y1="9" x2="15" y2="15"></line>
+                </svg>
+                <span>بلاغ عن مفقود</span>
+            </button>
+            <button class="action-btn found-btn" onclick="window.location.href='report-found.html'">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="8 12 11 15 16 10"></polyline>
+                </svg>
+                <span>بلاغ عن عثور</span>
+            </button>
+        </section>
+
+        <!-- Public Reports Section -->
+        <section class="public-reports-section">
+            <h3 class="section-title-public">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                    <path d="M2 12h20"></path>
+                </svg>
+                البلاغات العامة
+            </h3>
+
+            <div class="public-reports-list">
+                <!-- Public Report 1 -->
+                <div class="public-report-card" onclick="window.location.href='report-details.html?id=1'">
+                    <div class="report-header">
+                        <span class="report-type lost-type">مفقود</span>
+                        <span class="report-date">منذ يومين</span>
+                    </div>
+                    <h4 class="report-title">هاتف آيفون 14 برو</h4>
+                    <p class="report-description">آيفون 14 برو ماكس - لون أسود - فُقد في منطقة الرياض بارك</p>
+                    <div class="report-meta">
+                        <div class="meta-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>الرياض</span>
+                        </div>
+                        <div class="meta-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            <span>2024/12/09</span>
+                        </div>
+                    </div>
+                    <div class="report-footer">
+                        <span class="reward-badge">مكافأة: 500 ريال</span>
+                    </div>
+                </div>
+
+                <!-- Public Report 2 -->
+                <div class="public-report-card" onclick="window.location.href='report-details.html?id=3'">
+                    <div class="report-header">
+                        <span class="report-type lost-type">مفقود</span>
+                        <span class="report-date">منذ أسبوع</span>
+                    </div>
+                    <h4 class="report-title">مفاتيح سيارة تويوتا</h4>
+                    <p class="report-description">مفاتيح سيارة تويوتا كامري مع ريموت - فُقدت في حديقة الملك عبدالله</p>
+                    <div class="report-meta">
+                        <div class="meta-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>الرياض</span>
+                        </div>
+                        <div class="meta-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            <span>2024/12/04</span>
+                        </div>
+                    </div>
+                    <div class="report-footer">
+                        <span class="reward-badge">مكافأة: 300 ريال</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Chat Button -->
+    <button class="floating-chat" aria-label="الدردشة">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </button>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <button class="nav-item" onclick="window.location.href='index.html'" data-page="home">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>الرئيسية</span>
+        </button>
+
+        <button class="nav-item" onclick="window.location.href='index.html'" data-page="services">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            </svg>
+            <span>خدماتي</span>
+        </button>
+
+        <button class="nav-item" data-page="family">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>عائلتي</span>
+        </button>
+
+        <button class="nav-item" data-page="workers">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>عمالي</span>
+        </button>
+
+        <button class="nav-item" data-page="other">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>خدمات أخرى</span>
+        </button>
+    </nav>
+
+    <script src="lost-items.js"></script>
+</body>
+
+</html>
