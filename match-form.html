@@ -223,14 +223,14 @@
 
     <script>
         // Form submission handler
-        document.getElementById('matchForm' ).addEventListener('submit', function(e) {
+        document.getElementById('matchForm').addEventListener('submit', function (e) {
             e.preventDefault();
             // Redirect to success page
-            window.locatio 'success.html';
+            window.location.href = 'success.html';
         });
-        
+
         // Set max date to today
-        document.getElementById('foundDate').setAttribute('max', new ().ring().split('T')[0]);
+        document.getElementById('foundDate').setAttribute('max', new Date().toISOString().split('T')[0]);
     </script>
 </body>
 
