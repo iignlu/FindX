@@ -13,8 +13,14 @@ if (reportForm) {
         // Here you would typically send the data to a server
         console.log('Form submitted:', Object.fromEntries(formData));
 
-        // Redirect to success page
-        window.location.href = 'success.html';
+        // Check if this is a "found" report or "lost" report
+        if (reportForm.id === 'reportFoundForm') {
+            // Redirect to matching page for found items
+            window.location.href = 'matching.html';
+        } else {
+            // Redirect to success page for lost items
+            window.location.href = 'success.html';
+        }
     });
 }
 

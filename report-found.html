@@ -54,7 +54,7 @@
             <!-- Item Category -->
             <div class="form-group">
                 <label for="category" class="form-label">نوع العنصر الذي عثرت عليه *</label>
-                <select id="category" class="form-select" required>
+                <select id="category" class="form-select">
                     <option value="">اختر التصنيف</option>
                     <option value="documents">وثائق رسمية</option>
                     <option value="id">بطاقة هوية</option>
@@ -72,58 +72,40 @@
             <!-- Item Name -->
             <div class="form-group">
                 <label for="itemName" class="form-label">اسم العنصر *</label>
-                <input type="text" id="itemName" class="form-input" placeholder="مثال: محفظة جلدية" required>
+                <input type="text" id="itemName" class="form-input" placeholder="مثال: محفظة جلدية">
             </div>
 
             <!-- Item Description -->
             <div class="form-group">
                 <label for="description" class="form-label">وصف تفصيلي *</label>
                 <textarea id="description" class="form-textarea"
-                    placeholder="اذكر تفاصيل العنصر مثل اللون، الحجم، المحتويات..." required></textarea>
+                    placeholder="اذكر تفاصيل العنصر مثل اللون، الحجم، المحتويات..."></textarea>
             </div>
 
             <!-- Location Found -->
             <div class="form-group">
                 <label for="location" class="form-label">مكان العثور *</label>
-                <input type="text" id="location" class="form-input" placeholder="مثال: حديقة الملك عبدالله" required>
+                <input type="text" id="location" class="form-input" placeholder="مثال: حديقة الملك عبدالله">
             </div>
 
             <!-- Date Found -->
             <div class="form-group">
                 <label for="dateFound" class="form-label">تاريخ العثور *</label>
-                <input type="date" id="dateFound" class="form-input" required>
+                <input type="date" id="dateFound" class="form-input">
             </div>
 
             <!-- Current Location -->
             <div class="form-group">
                 <label for="currentLocation" class="form-label">مكان حفظ العنصر حالياً *</label>
                 <input type="text" id="currentLocation" class="form-input"
-                    placeholder="مثال: مركز الشرطة، منزلي، مكتب الأمن..." required>
-            </div>
-
-            <!-- Contact Name -->
-            <div class="form-group">
-                <label for="contactName" class="form-label">اسم المبلغ *</label>
-                <input type="text" id="contactName" class="form-input" placeholder="الاسم الكامل" required>
-            </div>
-
-            <!-- Contact Phone -->
-            <div class="form-group">
-                <label for="contactPhone" class="form-label">رقم الجوال *</label>
-                <input type="tel" id="contactPhone" class="form-input" placeholder="05XXXXXXXX" required>
-            </div>
-
-            <!-- Contact Email -->
-            <div class="form-group">
-                <label for="contactEmail" class="form-label">البريد الإلكتروني</label>
-                <input type="email" id="contactEmail" class="form-input" placeholder="example@email.com">
+                    placeholder="مثال: مركز الشرطة، منزلي، مكتب الأمن...">
             </div>
 
             <!-- Upload Photos -->
             <div class="form-group">
                 <label class="form-label">صور العنصر *</label>
                 <div class="file-upload">
-                    <input type="file" id="photos" accept="image/*" multiple required>
+                    <input type="file" id="photos" accept="image/*" multiple>
                     <div class="file-upload-content">
                         <div class="file-upload-icon">
                             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -145,17 +127,6 @@
                 <textarea id="identifyingFeatures" class="form-textarea"
                     placeholder="اذكر بعض التفاصيل التي يمكن للمالك الحقيقي معرفتها فقط (مثل: محتويات المحفظة، آخر رقم في البطاقة...)"></textarea>
                 <p class="form-hint">هذه المعلومات ستساعد في التحقق من هوية المالك الحقيقي</p>
-            </div>
-
-            <!-- Preferred Contact Method -->
-            <div class="form-group">
-                <label for="contactMethod" class="form-label">طريقة التواصل المفضلة *</label>
-                <select id="contactMethod" class="form-select" required>
-                    <option value="">اختر طريقة التواصل</option>
-                    <option value="phone">اتصال هاتفي</option>
-                    <option value="whatsapp">واتساب</option>
-                    <option value="email">بريد إلكتروني</option>
-                </select>
             </div>
 
             <!-- Additional Notes -->

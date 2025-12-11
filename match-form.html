@@ -77,41 +77,23 @@
 
         <!-- Match Form -->
         <form id="matchForm" class="form-section">
-            <!-- Finder Name -->
-            <div class="form-group">
-                <label for="finderName" class="form-label">اسمك *</label>
-                <input type="text" id="finderName" class="form-input" placeholder="الاسم الكامل" required>
-            </div>
-
-            <!-- Finder Phone -->
-            <div class="form-group">
-                <label for="finderPhone" class="form-label">رقم جوالك *</label>
-                <input type="tel" id="finderPhone" class="form-input" placeholder="05XXXXXXXX" required>
-            </div>
-
-            <!-- Finder Email -->
-            <div class="form-group">
-                <label for="finderEmail" class="form-label">بريدك الإلكتروني</label>
-                <input type="email" id="finderEmail" class="form-input" placeholder="example@email.com">
-            </div>
-
             <!-- Where Found -->
             <div class="form-group">
                 <label for="foundLocation" class="form-label">أين عثرت على العنصر؟ *</label>
-                <input type="text" id="foundLocation" class="form-input" placeholder="مثال: في موقف السيارات" required>
+                <input type="text" id="foundLocation" class="form-input" placeholder="مثال: في موقف السيارات">
             </div>
 
             <!-- When Found -->
             <div class="form-group">
                 <label for="foundDate" class="form-label">متى عثرت عليه؟ *</label>
-                <input type="date" id="foundDate" class="form-input" required>
+                <input type="date" id="foundDate" class="form-input">
             </div>
 
             <!-- Upload Photo Proof -->
             <div class="form-group">
                 <label class="form-label">صورة للعنصر الذي عثرت عليه *</label>
                 <div class="file-upload">
-                    <input type="file" id="proofPhoto" accept="image/*" required>
+                    <input type="file" id="proofPhoto" accept="image/*">
                     <div class="file-upload-content">
                         <div class="file-upload-icon">
                             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -132,16 +114,14 @@
             <div class="form-group">
                 <label for="verification" class="form-label">صف العنصر بالتفصيل للتحقق *</label>
                 <textarea id="verification" class="form-textarea"
-                    placeholder="اذكر تفاصيل العنصر التي تثبت أنك وجدته (مثل: لون الجراب، محتويات المحفظة، علامات مميزة...)"
-                    required></textarea>
+                    placeholder="اذكر تفاصيل العنصر التي تثبت أنك وجدته (مثل: لون الجراب، محتويات المحفظة، علامات مميزة...)"></textarea>
                 <p class="form-hint">هذه المعلومات ستساعد في التحقق من أنك عثرت على العنصر الصحيح</p>
             </div>
 
             <!-- Current Location -->
             <div class="form-group">
                 <label for="currentLocation" class="form-label">أين يوجد العنصر الآن؟ *</label>
-                <input type="text" id="currentLocation" class="form-input" placeholder="مثال: في منزلي، مركز الشرطة..."
-                    required>
+                <input type="text" id="currentLocation" class="form-input" placeholder="مثال: في منزلي، مركز الشرطة...">
             </div>
 
             <!-- Additional Notes -->
