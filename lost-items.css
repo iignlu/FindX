@@ -440,6 +440,101 @@
     color: var(--accent-green);
 }
 
+/* Section Header with Sort */
+.section-header-with-sort {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+/* Sort Dropdown */
+.sort-dropdown {
+    position: relative;
+}
+
+.sort-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    background-color: var(--bg-secondary);
+    border: 1px solid transparent;
+    border-radius: 20px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sort-btn:hover {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    border-color: rgba(95, 212, 160, 0.3);
+}
+
+.sort-btn svg:first-child {
+    color: var(--accent-green);
+}
+
+.sort-btn svg:last-child {
+    transition: transform 0.3s ease;
+}
+
+.sort-btn.active svg:last-child {
+    transform: rotate(180deg);
+}
+
+.sort-options {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    background-color: var(--bg-card);
+    border: 1px solid rgba(95, 212, 160, 0.2);
+    border-radius: 12px;
+    padding: 8px;
+    min-width: 160px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 100;
+}
+
+.sort-options.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.sort-option {
+    width: 100%;
+    padding: 10px 14px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+    text-align: right;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sort-option:hover {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.sort-option.active {
+    background-color: rgba(95, 212, 160, 0.15);
+    color: var(--accent-green);
+    font-weight: 600;
+}
+
+
 /* Category Filter */
 .category-filter {
     display: flex;

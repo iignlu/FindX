@@ -55,14 +55,36 @@
 
         <!-- Public Reports Section -->
         <section class="public-reports-section">
-            <h3 class="section-title-public">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
-                    <path d="M2 12h20"></path>
-                </svg>
-                البلاغات العامة
-            </h3>
+            <div class="section-header-with-sort">
+                <h3 class="section-title-public">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                        <path d="M2 12h20"></path>
+                    </svg>
+                    البلاغات العامة
+                </h3>
+
+                <!-- Sort Dropdown -->
+                <div class="sort-dropdown">
+                    <button class="sort-btn" id="sortBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M3 6h18M7 12h10M11 18h2"></path>
+                        </svg>
+                        <span id="sortLabel">الأحدث</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="sort-options" id="sortOptions">
+                        <button class="sort-option active" data-sort="newest">الأحدث</button>
+                        <button class="sort-option" data-sort="closest">الأقرب لي</button>
+                        <button class="sort-option" data-sort="city">حسب المدينة</button>
+                    </div>
+                </div>
+            </div>
 
             <!-- Category Filter -->
             <div class="category-filter">
@@ -138,9 +160,6 @@
                             <span>2024/12/04</span>
                         </div>
                     </div>
-                    <div class="report-footer">
-                        <span class="reward-badge">مكافأة: 300 ريال</span>
-                    </div>
                 </div>
 
                 <!-- Public Report 3 - Wallet -->
@@ -205,9 +224,6 @@
                             </svg>
                             <span>2024/12/06</span>
                         </div>
-                    </div>
-                    <div class="report-footer">
-                        <span class="reward-badge">مكافأة: 1000 ريال</span>
                     </div>
                 </div>
 
@@ -307,9 +323,6 @@
                             </svg>
                             <span>2024/12/05</span>
                         </div>
-                    </div>
-                    <div class="report-footer">
-                        <span class="reward-badge">مكافأة: 350 ريال</span>
                     </div>
                 </div>
             </div>
