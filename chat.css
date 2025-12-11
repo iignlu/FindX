@@ -51,6 +51,41 @@ body {
     color: var(--accent-green);
 }
 
+/* Chat Back Button */
+.chat-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    background: rgba(95, 212, 160, 0.1);
+    border: 1px solid rgba(95, 212, 160, 0.2);
+    border-radius: 20px;
+    color: var(--accent-green);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.chat-back-btn:hover {
+    background: rgba(95, 212, 160, 0.2);
+    border-color: var(--accent-green);
+    transform: translateX(3px);
+}
+
+.chat-back-btn:active {
+    transform: translateX(1px) scale(0.98);
+}
+
+.chat-back-btn svg {
+    flex-shrink: 0;
+}
+
+.chat-back-btn span {
+    font-family: inherit;
+}
+
+
 /* Confidentiality Notice */
 .confidentiality-notice {
     position: fixed;
