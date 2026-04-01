@@ -146,6 +146,15 @@ body::before {
     align-items: center;
     justify-content: center;
     transition: all 0.3s ease;
+    padding: 0;
+    position: relative;
+}
+
+.icon-btn svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+    margin: auto;
 }
 
 .icon-btn:hover {
