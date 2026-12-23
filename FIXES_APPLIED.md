@@ -1,3 +1,5 @@
+> **Outdated (December 2025), kept for history.** Some files named below no longer exist, and the project is a prototype, not production ready. Use [README.md](./README.md) for setup.
+
 # ✅ All Issues Fixed - FindX Project
 
 ## 🔍 Issues Found and Fixed:

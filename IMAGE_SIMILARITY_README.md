@@ -56,9 +56,7 @@ Simply open `image-similarity.html` in your browser, or click the AI comparison 
 
 ## Similarity Score Interpretation
 
-- **70-100%**: High match (تطابق عالي) - Very similar images ✅
-- **40-69%**: Medium match (تطابق متوسط) - Somewhat similar ⚠️
-- **0-39%**: Low match (تطابق منخفض) - Different images ❌
+The page colours scores of 70 and above as high, 40 to 69 as medium and below 40 as low. **These bands are not calibrated.** Unrelated images usually score around 70, so a "high" result does not mean the photos show the same item. See [Limitations](./README.md#limitations) for measured examples.
 
 ## API Endpoints
 
@@ -97,14 +95,14 @@ Welcome page with API information
 
 **Model:** ResNet18 (11 million parameters)
 - **Speed:** ~50-100ms per comparison on CPU
-- **Memory:** ~200 MB RAM
+- **Memory:** ~500 MB RAM (whole server process, measured on Linux)
 - **Model Size:** 45 MB
-- **Accuracy:** Good for general similarity matching
+- **Accuracy:** Not evaluated. It does not reliably identify the same item
 
 ## Troubleshooting
 
 ### First Run
-On first run, the model will be downloaded (~45MB). This only happens once.
+On first run, the model will be downloaded (~45MB), which needs internet access. This only happens once.
 
 ### CORS Errors
 Make sure the Flask server is running and CORS is enabled (already configured).
@@ -114,7 +112,7 @@ If the API server is not running, the frontend will show a random score for demo
 
 ## Integration with FindX
 
-The AI comparison button is located in the header (top-right) next to the notifications button. It's accessible from any page in the FindX application.
+The AI comparison button is located in the header (top-right) next to the notifications button. It is only on the home page (`index.html`), and it is not connected to the report or matching pages.
 
 ## Technical Details
 
@@ -135,4 +133,4 @@ python api_server.py
 # Open image-similarity.html in browser
 ```
 
-That's it! Your image similarity system is ready to use. 🚀
+This is a prototype, not a production service.
