@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تم العثور على مطابقة!</title>
+    <title>مثال على نتيجة المطابقة (عرض تجريبي)</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="lost-items.css">
     <link rel="stylesheet" href="success.css">
@@ -20,26 +20,24 @@
                         <path d="M15 18l-6-6 6-6"></path>
                     </svg>
                 </button>
-                <h2 class="page-title">نتيجة المطابقة</h2>
+                <h2 class="page-title">مثال على المطابقة</h2>
             </div>
         </div>
     </header>
 
     <!-- Main Content -->
     <main class="form-container">
-        <!-- Success Animation -->
-        <div class="success-content" style="padding: 20px 0;">
-            <div class="checkmark-circle">
-                <svg class="checkmark" viewBox="0 0 52 52">
-                    <circle class="checkmark-circle-bg" cx="26" cy="26" r="25" fill="none" />
-                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
-                </svg>
+        <!-- Demo Notice -->
+        <div class="demo-notice" role="note">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3L2 20h20L12 3z"></path>
+                <path d="M12 10v4M12 17v.01"></path>
+            </svg>
+            <div>
+                <h1>عرض تجريبي ببيانات وهمية</h1>
+                <p>لم تتم أي مطابقة فعلية. البلاغ أدناه مثال يُختار عشوائيًا من قائمة ثابتة، ولا علاقة له بما أدخلته أو بصورك.</p>
             </div>
-
-            <h1 class="success-title">تم العثور على مطابقة!</h1>
-            <p class="success-message">
-                وجدنا بلاغ مفقود يطابق العنصر الذي عثرت عليه
-            </p>
         </div>
 
         <!-- Matched Item Card -->
@@ -87,8 +85,7 @@
                     <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                     <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                 </svg>
-                <p><strong>محادثة سرية:</strong> جميع المحادثات مشفرة ومحمية. لن يتم مشاركة معلوماتك الشخصية مع الطرف
-                    الآخر حتى يتم التحقق من المطابقة</p>
+                <p><strong>محادثة تجريبية:</strong> الردود آلية ولا يوجد طرف آخر. لا تكتب معلومات شخصية.</p>
             </div>
 
             <!-- Chat Button -->
@@ -97,7 +94,7 @@
                     style="display: inline-block; vertical-align: middle; margin-left: 8px;">
                     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
                 </svg>
-                بدء المحادثة مع المالك
+                فتح المحادثة التجريبية
             </button>
         </section>
     </main>

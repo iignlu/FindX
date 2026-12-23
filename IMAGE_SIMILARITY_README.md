@@ -52,13 +52,11 @@ Simply open `image-similarity.html` in your browser, or click the AI comparison 
 
 1. **Upload Images**: Click "اختر صورة" to upload two images
 2. **Compare**: Click "قارن الصور" button
-3. **View Results**: See the similarity score (0-100%) and match verdict
+3. **View Results**: See the experimental visual similarity score (0-100%)
 
 ## Similarity Score Interpretation
 
-- **70-100%**: High match (تطابق عالي) - Very similar images ✅
-- **40-69%**: Medium match (تطابق متوسط) - Somewhat similar ⚠️
-- **0-39%**: Low match (تطابق منخفض) - Different images ❌
+**The score is experimental and not calibrated.** Unrelated images usually score around 70, and different items can score higher than two photos of the same item. No threshold is reliable, so the page gives no match verdict. See [Limitations](./README.md#limitations) for measured examples.
 
 ## API Endpoints
 
@@ -97,24 +95,24 @@ Welcome page with API information
 
 **Model:** ResNet18 (11 million parameters)
 - **Speed:** ~50-100ms per comparison on CPU
-- **Memory:** ~200 MB RAM
+- **Memory:** ~500 MB RAM (whole server process, measured on Linux)
 - **Model Size:** 45 MB
-- **Accuracy:** Good for general similarity matching
+- **Accuracy:** Not evaluated. It does not reliably identify the same item
 
 ## Troubleshooting
 
 ### First Run
-On first run, the model will be downloaded (~45MB). This only happens once.
+On first run, the model will be downloaded (~45MB), which needs internet access. This only happens once.
 
 ### CORS Errors
 Make sure the Flask server is running and CORS is enabled (already configured).
 
-### Demo Mode
-If the API server is not running, the frontend will show a random score for demonstration purposes and display a warning message.
+### Server Not Running
+The page shows an error saying the image matching service is unavailable, with a retry button. It never shows a made-up score.
 
 ## Integration with FindX
 
-The AI comparison button is located in the header (top-right) next to the notifications button. It's accessible from any page in the FindX application.
+The AI comparison button is located in the header (top-right) next to the notifications button. It is only on the home page (`index.html`), and it is not connected to the report or matching pages.
 
 ## Technical Details
 
@@ -135,4 +133,4 @@ python api_server.py
 # Open image-similarity.html in browser
 ```
 
-That's it! Your image similarity system is ready to use. 🚀
+This is a prototype, not a production service.

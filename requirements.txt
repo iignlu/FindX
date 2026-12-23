@@ -1,5 +1,8 @@
-flask
-flask-cors
-torch
-torchvision
-Pillow
+# CPU-only PyTorch wheels: on Linux the default PyPI build pulls in several GB of CUDA libraries.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+flask>=3.0,<4
+flask-cors>=5.0,<7
+torch>=2.2,<3
+torchvision>=0.17,<1
+Pillow>=10.0
