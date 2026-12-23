@@ -52,11 +52,11 @@ Simply open `image-similarity.html` in your browser, or click the AI comparison 
 
 1. **Upload Images**: Click "اختر صورة" to upload two images
 2. **Compare**: Click "قارن الصور" button
-3. **View Results**: See the similarity score (0-100%) and match verdict
+3. **View Results**: See the experimental visual similarity score (0-100%)
 
 ## Similarity Score Interpretation
 
-The page colours scores of 70 and above as high, 40 to 69 as medium and below 40 as low. **These bands are not calibrated.** Unrelated images usually score around 70, so a "high" result does not mean the photos show the same item. See [Limitations](./README.md#limitations) for measured examples.
+**The score is experimental and not calibrated.** Unrelated images usually score around 70, and different items can score higher than two photos of the same item. No threshold is reliable, so the page gives no match verdict. See [Limitations](./README.md#limitations) for measured examples.
 
 ## API Endpoints
 
@@ -107,8 +107,8 @@ On first run, the model will be downloaded (~45MB), which needs internet access.
 ### CORS Errors
 Make sure the Flask server is running and CORS is enabled (already configured).
 
-### Demo Mode
-If the API server is not running, the frontend will show a random score for demonstration purposes and display a warning message.
+### Server Not Running
+The page shows an error saying the image matching service is unavailable, with a retry button. It never shows a made-up score.
 
 ## Integration with FindX
 

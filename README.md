@@ -1,7 +1,7 @@
 # FindX
 
-> **Status: prototype / UI demo. Not a working lost-and-found service.**
-> Not affiliated with, endorsed by, or connected to any government entity. The interface imitates the style of Saudi e-government portals for demonstration only. Do not enter real personal data.
+> **Status: finished educational prototype / UI demo. Not a working lost-and-found service, and no further development is planned.**
+> Not affiliated with, endorsed by, or connected to any government entity. The interface is inspired by the style of Saudi e-government portals for educational purposes only, and its icons are generic originals. Do not enter real personal data.
 
 FindX explores a **lost and found service (خدمة المفقودات)** inside an e-government style app, plus a separate tool that scores how similar two photos are.
 
@@ -11,7 +11,7 @@ FindX explores a **lost and found service (خدمة المفقودات)** inside
 |---|---|
 | Image comparison (`image-similarity.html` + `api_server.py`) | **Works.** Compares two images you upload, using ResNet18 features |
 | Report lost / report found forms | UI only. Nothing is validated, sent or stored |
-| Match shown after reporting a found item (`matching.html`) | **Random** pick from a hard-coded list. It does not use the image model |
+| Match shown after reporting a found item (`matching.html`) | **Random** pick from a hard-coded list. It does not use the image model, and the page says so |
 | Public reports list | Hard-coded HTML. Filtering works, sorting only changes the label |
 | Chat | Simulated. Replies are random canned messages |
 | Other services on the home page | Placeholders |
@@ -41,9 +41,9 @@ The server listens on this machine only. Port 5000 is hard-coded in `api_server.
 
 ### 2. Frontend
 
-Open `index.html` in a browser; no web server or build step is needed. The image comparison button is in the home page header. Sample photos are in `test-img/`.
+Open `index.html` in a browser; no web server or build step is needed. The image comparison button is in the home page header. Sample photos are in `test-img/`. The clip in `Vid-test/` was recorded with an older version of this page, which still showed a "Confidence" label.
 
-**If the backend is not running, the comparison page shows a random score**, followed by an alert saying the result is only illustrative.
+If the backend is not running, the comparison page shows an error with a retry button. A score only appears when the model returns one.
 
 ## Limitations
 
@@ -56,8 +56,8 @@ Open `index.html` in a browser; no web server or build step is needed. The image
 | Random noise vs. a plain white image | 71.57 |
 
 - Two *different* watches (82.90) scored higher than two photos of the *same* watch (79.25), so no threshold separates these pairs.
-- The score is `(cosine + 1) * 50`, so unrelated images still land around 70. The page colours 70 and above as a high match, which means every pair above looks like a match.
-- The "Confidence" label on the page is this similarity score, not a probability.
+- The score is `(cosine + 1) * 50`, so unrelated images still land around 70. For this reason the page shows the number as an experimental, uncalibrated visual similarity score and gives no match verdict.
+- The score is not a probability or a confidence level.
 - Six photos are far too few to measure accuracy; they are only enough to show the problem.
 
 **Missing for real use:** database, accounts, search across stored reports, upload size limits, privacy controls, automated tests and a production server.

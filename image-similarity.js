@@ -16,6 +16,9 @@ function handleImageUpload(event, previewId, imageNumber) {
     const file = event.target.files[0];
     if (!file) return;
 
+    // Any score on screen belongs to the previous pair
+    clearOutcome();
+
     const reader = new FileReader();
     reader.onload = function (e) {
         const preview = document.getElementById(previewId);
@@ -43,82 +46,84 @@ function checkImagesReady() {
     }
 }
 
-// Compare button handler
-document.getElementById('compareBtn').addEventListener('click', async function () {
+// Identifies the latest comparison, so a late response for an older pair is ignored
+let comparisonId = 0;
+
+function clearOutcome() {
+    comparisonId++;
+    document.getElementById('results').classList.remove('show');
+    document.getElementById('loading').classList.remove('show');
+    document.getElementById('errorBox').hidden = true;
+    document.getElementById('scoreValue').textContent = '';
+}
+
+async function compareImages() {
     if (!image1Data || !image2Data) {
         alert('الرجاء رفع الصورتين أولاً');
         return;
     }
 
-    // Hide results, show loading
-    document.getElementById('results').classList.remove('show');
+    clearOutcome();
+    const currentId = comparisonId;
+    const compareBtn = document.getElementById('compareBtn');
+    compareBtn.disabled = true;
     document.getElementById('loading').classList.add('show');
 
+    let score = null;
+    let rejected = false;
+
     try {
-        // Create FormData
         const formData = new FormData();
         formData.append('image1', image1Data);
         formData.append('image2', image2Data);
 
-        // Send to backend API
         const response = await fetch('http://localhost:5000/compare', {
             method: 'POST',
-            body: formData
+            body: formData,
+            signal: AbortSignal.timeout(30000)
         });
-
-        if (!response.ok) {
-            throw new Error('فشل في الاتصال بالخادم');
-        }
-
         const data = await response.json();
 
-        // Hide loading, show results
-        document.getElementById('loading').classList.remove('show');
-        displayResults(data.similarity_score);
-
+        if (response.ok && Number.isFinite(data.similarity_score)) {
+            score = data.similarity_score;
+        } else {
+            // The API itself answered, but could not process these files
+            rejected = !response.ok && Boolean(data.error);
+        }
     } catch (error) {
         console.error('Error:', error);
-        document.getElementById('loading').classList.remove('show');
-
-        // For demo purposes, show a random score if API is not available
-        const demoScore = Math.random() * 100;
-        displayResults(demoScore);
-
-        // Show warning
-        setTimeout(() => {
-            alert('تنبيه: الخادم غير متصل. النتيجة المعروضة هي للتوضيح فقط.');
-        }, 500);
     }
-});
 
-function displayResults(score) {
-    // Round score to 2 decimal places
-    score = Math.round(score * 100) / 100;
+    checkImagesReady();
+    if (currentId !== comparisonId) return;
 
-    // Update score display
-    document.getElementById('scoreValue').textContent = score + '%';
-
-    // Update progress bar
-    const progressFill = document.getElementById('progressFill');
-    setTimeout(() => {
-        progressFill.style.width = score + '%';
-    }, 100);
-
-    // Display confidence percentage
-    const verdict = document.getElementById('verdict');
-    verdict.textContent = `Confidence: ${score}%`;
-
-    // Set color based on score
-    if (score >= 70) {
-        verdict.className = 'match-verdict high';
-    } else if (score >= 40) {
-        verdict.className = 'match-verdict medium';
+    document.getElementById('loading').classList.remove('show');
+    if (score !== null) {
+        displayResults(score);
     } else {
-        verdict.className = 'match-verdict low';
+        displayError(rejected);
     }
+}
 
-    // Show results
+document.getElementById('compareBtn').addEventListener('click', compareImages);
+document.getElementById('retryBtn').addEventListener('click', compareImages);
+
+// Only called with a score returned by the model
+function displayResults(score) {
+    document.getElementById('scoreValue').textContent = `${score.toFixed(2)}%`;
     document.getElementById('results').classList.add('show');
+    document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function displayError(rejected) {
+    document.getElementById('errorTitle').textContent = rejected
+        ? 'تعذّرت مقارنة الصورتين'
+        : 'خدمة مطابقة الصور غير متاحة حاليًا';
+    document.getElementById('errorText').textContent = rejected
+        ? 'تأكد من أن الملفين صورتان سليمتان بصيغة JPG أو PNG ثم أعد المحاولة.'
+        : 'لم نتمكن من حساب درجة التشابه. تأكد من تشغيل الخادم ثم أعد المحاولة.';
+    document.getElementById('errorBox').hidden = false;
+    document.getElementById('errorBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
 // Reset functionality
@@ -150,6 +155,6 @@ function resetComparison() {
 
     document.getElementById('image1Input').value = '';
     document.getElementById('image2Input').value = '';
-    document.getElementById('results').classList.remove('show');
+    clearOutcome();
     document.getElementById('compareBtn').disabled = true;
 }
